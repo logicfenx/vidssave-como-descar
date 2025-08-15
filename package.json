@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/vidssave-como-descar",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a vidssave-como-descar",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/vidssave-como-descar.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://bitcu.co/vidssave/"
+    },
+    "homepage": "https://bitcu.co/vidssave/"
+}
